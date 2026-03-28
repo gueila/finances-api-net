@@ -1,0 +1,37 @@
+## --- Artefactos de Compilación ---
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Tt]est[Rr]esults/
+
+## --- Configuración Local y Secretos ---
+# No subir configuraciones que contengan credenciales reales
+appsettings.Development.json
+appsettings.Local.json
+*.user
+*.userosscache
+*.sln.docstates
+
+## --- Herramientas de .NET (Entity Framework, etc.) ---
+*.db
+*.db-shm
+*.db-wal
+.utp/
+.vs/
+.vscode/
+.idea/
+
+## --- Paquetes y Dependencias ---
+*.nupkg
+# Las carpetas de paquetes suelen restaurarse mediante NuGet
+packages/
+node_modules/
+
+## --- Publicación y Docker ---
+publish/
+.dockerignore
+bin/Release/net8.0/publish/
+
+## --- Otros ---
+.DS_Store
+Thumbs.db
